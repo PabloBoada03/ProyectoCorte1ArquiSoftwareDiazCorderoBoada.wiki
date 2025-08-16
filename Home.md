@@ -20,7 +20,7 @@ Reducir la **brecha digital** que enfrentan los adultos mayores, permitiéndoles
 ---
 
 ## Contenido de la Wiki
-🔹 [Presentación del Proyecto](./Presentación-del-Proyecto)  
+🔹 [Acerca de](./Presentación-del-Proyecto)  
 🔹 [Fundamentos de Ingeniería de Software](./Fundamentos-de-Ingeniería-de-Software)  
 🔹 [Diseño de Software (SOLID y Patrones)](./Diseño-de-Software)  
 🔹 [Implementación](./Implementación)  
