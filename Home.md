@@ -5,3 +5,5 @@ En la actualidad existen necesidades que no había hace 30 o 40 años. Con la ll
 ## Presentamos AllLink ![AllLink Logo](https://github.com/PabloBoada03/ProyectoCorte1ArquiSoftwareDiazCorderoBoada/blob/main/Assets/AllLink_Logo.png)
 
 Una aplicación cuyo objetivo es facilitar el uso de estos dispositivos a adultos mayores y personas poco inmersas en el mundo de la tecnología. Su nombre proviene de la unión de las palabras **"Always"** y **"Link"**. La primera, porque es una app que está diseñada para usarse como alternativa al sistema operativo (sin reemplazarlo) de tabletas y celulares Android, por lo que está pensada para usarse **siempre** que se utilice el dispositivo. La palabra "Link" representa su capacidad de conectividad con una o varias personas relacionadas al usuario principal de la aplicación (el adulto mayor en cuestión).
+
+Muchas de estas personas tienen problemas para adaptarse al mundo de las tabletas y teléfonos inteligentes, con AllLink queremos Ofrecer una interfaz sencilla que cierre esa brecha tecnológica.
