@@ -14,7 +14,8 @@ En esta sección presentamos a los integrantes del equipo de desarrollo de **All
 Tengo 20 años y actualmente estudio **Ingeniería Informática**.  
 Mis hobbies principales son **jugar tenis** y **videojuegos** 🎾🎮.  
 Soy amante de los gatos 🐱 y prefiero a los gatos antes que a los perros.  
-Me motiva aprender nuevas tecnologías y aplicarlas en proyectos que tengan un impacto positivo.    
+Tengo experiencia en **desarrollo frontend** tanto de páginas web como de aplicaciones móviles, utilizando tecnologías como **HTML, CSS, JavaScript** y **Kotlin**.  
+Me motiva aprender nuevas tecnologías y aplicarlas en proyectos que tengan un impacto positivo.   
 
 ---
 
