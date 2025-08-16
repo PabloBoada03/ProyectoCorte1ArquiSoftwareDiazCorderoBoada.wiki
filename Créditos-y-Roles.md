@@ -39,4 +39,5 @@ La música es una de mis grandes pasiones: toco el **bajo**, la **guitarra** �
 Me interesa aplicar principios de **arquitectura de software**, buenas prácticas de diseño (**SOLID**, patrones de diseño, metodologías ágiles) y enfoques modernos de desarrollo en proyectos tanto académicos como personales.  
 He trabajado con tecnologías como **Laravel**, **Vue**, **React**, **Python** y **SQL Server**, y me motiva seguir explorando áreas como **ciberseguridad**, **redes**, **ETL/Big Data** y **aplicaciones de IA**.  
 Disfruto aprender nuevas herramientas y ponerlas en práctica en proyectos colaborativos, buscando siempre soluciones eficientes e innovadoras.  
+
 ---
