@@ -32,6 +32,9 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor i
 **Rol en el equipo:** Desarrollador Backend.  
 
 📄 **Acerca de mí:**  
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.  
-
+Tengo 22 años y soy estudiante de **Ingeniería Informática** en la Universidad de La Sabana.  
+La música es una de mis grandes pasiones: toco el **bajo**, la **guitarra** 🎸 y también canto 🎤.  
+Me interesa aplicar principios de **arquitectura de software**, buenas prácticas de diseño (**SOLID**, patrones de diseño, metodologías ágiles) y enfoques modernos de desarrollo en proyectos tanto académicos como personales.  
+He trabajado con tecnologías como **Laravel**, **Vue**, **React**, **Python** y **SQL Server**, y me motiva seguir explorando áreas como **ciberseguridad**, **redes**, **ETL/Big Data** y **aplicaciones de IA**.  
+Disfruto aprender nuevas herramientas y ponerlas en práctica en proyectos colaborativos, buscando siempre soluciones eficientes e innovadoras.  
 ---
