@@ -10,6 +10,7 @@ En esta sección presentamos a los integrantes del equipo de desarrollo de **All
 **Rol en el equipo:** Desarrolladora móvil y frontend.  
 
 📄 **Acerca de mí:**  
+
 Tengo 20 años y actualmente estudio **Ingeniería Informática**.  
 Mis hobbies principales son **jugar tenis** y **videojuegos** 🎾🎮.  
 Soy amante de los gatos 🐱 y prefiero a los gatos antes que a los perros.  
@@ -32,6 +33,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor i
 **Rol en el equipo:** Desarrollador Backend.  
 
 📄 **Acerca de mí:**  
+
 Tengo 22 años y soy estudiante de **Ingeniería Informática** en la Universidad de La Sabana.  
 La música es una de mis grandes pasiones: toco el **bajo**, la **guitarra** 🎸 y también canto 🎤.  
 Me interesa aplicar principios de **arquitectura de software**, buenas prácticas de diseño (**SOLID**, patrones de diseño, metodologías ágiles) y enfoques modernos de desarrollo en proyectos tanto académicos como personales.  
