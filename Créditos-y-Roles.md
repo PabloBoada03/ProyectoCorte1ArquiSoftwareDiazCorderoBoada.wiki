@@ -5,7 +5,7 @@ En esta sección presentamos a los integrantes del equipo de desarrollo de **All
 ---
 
 ## 📱 Ana María
-<img src="https://github.com/PabloBoada03/ProyectoCorte1ArquiSoftwareDiazCorderoBoada/blob/main/Assets/AnaMa.jpg" alt="Ana María" width="200"/>
+<img src=https://github.com/PabloBoada03/ProyectoCorte1ArquiSoftwareDiazCorderoBoada/blob/main/Assets/AnaMa.jpg alt="Ana María" width="200"/>
 
 **Rol en el equipo:** Desarrolladora móvil y frontend.  
 
