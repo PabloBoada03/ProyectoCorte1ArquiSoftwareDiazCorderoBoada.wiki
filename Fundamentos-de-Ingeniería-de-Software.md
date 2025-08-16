@@ -22,3 +22,12 @@ En AllLink, aplicamos ciertos atributos de calidad para que nuestra aplicación 
   - Compatibilidad con lectores de pantalla.  
 
 ---
+## Flujo de Desarrollo
+
+Para el proyecto **AllLink** elegimos un enfoque **Ágil**, específicamente un proceso iterativo incremental.  
+Esto nos permite construir la aplicación en **pequeños módulos funcionales**, validar resultados rápidamente y adaptarnos a cambios en los requisitos.
+
+### Justificación
+- El público objetivo (adultos mayores y cuidadores) requiere **probar prototipos temprano** para garantizar usabilidad.  
+- La aplicación puede crecer en funcionalidades (ej: primero llamadas y recordatorios, luego citas médicas, más adelante integración con IoT).  
+---
