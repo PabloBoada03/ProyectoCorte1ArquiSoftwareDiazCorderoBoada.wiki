@@ -5,6 +5,7 @@ En esta sección presentamos a los integrantes del equipo de desarrollo de **All
 ---
 
 ## 📱 Ana María
+![Ana María](url)
 **Rol en el equipo:** Desarrolladora móvil y frontend.  
 
 📄 **Acerca de mí:**  
