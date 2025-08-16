@@ -23,6 +23,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor i
 ---
 
 ## 🗄️ Pablo
+
+<img src=https://github.com/PabloBoada03/ProyectoCorte1ArquiSoftwareDiazCorderoBoada/blob/main/Assets/Pablo.jpg alt="Pablo" width="200"/>
 **Rol en el equipo:** Desarrollador Backend.  
 
 📄 **Acerca de mí:**  
