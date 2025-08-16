@@ -21,7 +21,7 @@ Reducir la **brecha digital** que enfrentan los adultos mayores, permitiéndoles
 
 ## Contenido de la Wiki
 🔹 [Acerca de](https://github.com/PabloBoada03/ProyectoCorte1ArquiSoftwareDiazCorderoBoada/wiki/Acerca-de)  
-🔹 [Fundamentos de Ingeniería de Software](./Fundamentos-de-Ingeniería-de-Software)  
+🔹 [Fundamentos de Ingeniería de Software](https://github.com/PabloBoada03/ProyectoCorte1ArquiSoftwareDiazCorderoBoada/wiki/Fundamentos-de-Ingenier%C3%ADa-de-Software)  
 🔹 [Diseño de Software (SOLID y Patrones)](./Diseño-de-Software)  
 🔹 [Implementación](./Implementación)  
 🔹 [Análisis Técnico](./Análisis-Técnico)  
