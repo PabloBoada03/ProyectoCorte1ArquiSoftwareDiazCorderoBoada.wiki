@@ -1,0 +1,1 @@
+Welcome to the ProyectoCorte1ArquiSoftwareDiazCorderoBoada wiki!
