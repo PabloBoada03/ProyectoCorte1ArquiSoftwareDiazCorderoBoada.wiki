@@ -1,3 +1,8 @@
+Para las soluciones planteadas a las problemáticas que presentamos, se realizó este diagrama de casos de uso en el que se muestra como dos tipos de usuario diferente interactúan con la misma aplicación:
+
+![CasosDeUso](https://github.com/PabloBoada03/ProyectoCorte1ArquiSoftwareDiazCorderoBoada/blob/main/Assets/CasosDeUso.png)
+
+---
 En AllLink, aplicamos ciertos atributos de calidad para que nuestra aplicación sea lo más cómoda de usar y mantener.
 
 ##  Atributos de Calidad aplicados
