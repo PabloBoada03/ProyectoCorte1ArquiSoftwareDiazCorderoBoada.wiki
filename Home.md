@@ -1,6 +1,6 @@
 # Bienvenidos a **AllLink**
 
-![AllLink Logo](https://github.com/PabloBoada03/ProyectoCorte1ArquiSoftwareDiazCorderoBoada/blob/main/Assets/AllLink_Logo.png)
+![AllLink Logo](https://github.com/PabloBoada03/ProyectoCorte1ArquiSoftwareDiazCorderoBoada/blob/main/Assets/AllLink_Logo_New.png)
 
 ---
 
