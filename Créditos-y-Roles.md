@@ -19,8 +19,8 @@ Me motiva aprender nuevas tecnologías y aplicarlas en proyectos que tengan un i
 
 ---
 
-## 🧩 Isabela
-**Rol en el equipo:** ROL.  
+## 👩‍💻 Isabela
+**Rol en el equipo:** Desarrolladora de software.  
 
 📄 **Acerca de mí:**  
 
