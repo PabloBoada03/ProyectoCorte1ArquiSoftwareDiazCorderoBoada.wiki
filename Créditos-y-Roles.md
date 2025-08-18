@@ -23,7 +23,20 @@ Me motiva aprender nuevas tecnologías y aplicarlas en proyectos que tengan un i
 **Rol en el equipo:** ROL.  
 
 📄 **Acerca de mí:**  
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.  
+
+Tengo **19 años** y estoy estudiando **Ingeniería Informática** en la Universidad de La Sabana. 🎓  
+
+Además, soy **bailarina** de ballet 🩰, salsa 💃 y bachata 🕺.  
+Toco **guitarra acústica** 🎸, **eléctrica** 🎶 y también canto 🎤, pues el baile y la música son partes importantes que me han acompañado toda mi vida. 🎵  
+
+Me interesa el **diseño y desarrollo de software** 💻, incluyendo conocimientos de **UX/UI** 🎨, **metodologías de project management** 📊, **principios SOLID** 🧩 y **patrones de diseño** 🏗️.  
+Aplico estos conocimientos en proyectos de **innovación 🌱, sostenibilidad 🌍 y desarrollo tecnológico ⚡** que puedan generar un efecto positivo en la sociedad. 🤝  
+
+Tengo experiencia con tecnologías de desarrollo como **React ⚛️, Python 🐍, JavaScript ✨, Java ☕, HTML/CSS 🌐, Kotlin 📱 y XML 📑**.  
+También he trabajado en áreas de **ciberseguridad 🔒, sistemas de información 🗄️, bases de datos 🛢️, analítica 📈, IoT 🤖, redes 🌐 e infraestructura de TI 🖧**, usando herramientas como **SQL Server, MySQL, Firebase 🔥, Arduino IDE ⚙️ (C++), ETL/Big Data 📊 y Power Apps ⚡**.  
+
+Me gusta trabajar en **equipo 🤝**, siempre estoy abierta a **aprender cosas nuevas 📚** y a mejorar día a día 🌟 para desarrollarme personal y profesionalmente. 🚀  
+  
 
 ---
 
