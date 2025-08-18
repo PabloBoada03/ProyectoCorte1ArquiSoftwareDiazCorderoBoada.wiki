@@ -23,6 +23,9 @@ Me motiva **aprender nuevas tecnologías 📚** y aplicarlas en proyectos que ge
 ---
 
 ## 👩‍💻 Isabela
+
+<img src=https://github.com/PabloBoada03/ProyectoCorte1ArquiSoftwareDiazCorderoBoada/blob/main/Assets/Isa.jpg alt="Isa" width="200"/>
+
 **Rol en el equipo:** Desarrolladora de software.  
 
 📄 **Acerca de mí:**  
